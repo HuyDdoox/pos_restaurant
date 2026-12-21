@@ -33,3 +33,7 @@ Thumbs.db
 # AI & Agent runtime
 .ai/
 .agents/
+GEMINI.md
+AGENTS.md
+CLAUDE.md
+*.bat
